@@ -4,16 +4,10 @@ import {
   Wifi, 
   Users, 
   Waves, 
-  Sun, 
-  Leaf, 
-  Heart, 
   Mail, 
   Phone,
   Send,
-  CheckCircle,
-  Mountain,
-  Home,
-  Coffee
+  CheckCircle
 } from 'lucide-react';
 
 function App() {
@@ -40,9 +34,9 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-stone-50">
+    <div className="bg-stone-50">
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-ocean-50 to-sand-50">
+      <section className="min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-ocean-50 to-sand-50">
         <div className="absolute inset-0 z-0">
           <video
             autoPlay
@@ -66,7 +60,7 @@ function App() {
             <span className="text-sm font-medium tracking-widest uppercase">Nomio — South Lombok</span>
           </div>
           <h1 className="text-6xl md:text-8xl font-light mb-8 leading-none tracking-tight">
-            Ocean coliving
+            Ocean Stays
             <span className="block font-medium">for builders</span>
           </h1>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
@@ -87,16 +81,16 @@ function App() {
       </section>
 
       {/* Vision Section */}
-      <section id="vision" className="py-32 bg-gradient-to-br from-ocean-50 via-white to-sand-50">
-        <div className="container mx-auto px-8 max-w-6xl">
+      <section id="vision" className="min-h-screen flex items-center bg-gradient-to-br from-ocean-50 via-white to-sand-50 py-20">
+        <div className="w-full max-w-6xl mx-auto px-8">
           <div className="text-center mb-20">
             <h2 className="text-4xl md:text-6xl font-light text-stone-900 mb-8 tracking-tight">
               Our Vision
             </h2>
             <div className="w-16 h-px bg-ocean-400 mx-auto mb-8"></div>
             <p className="text-lg text-stone-700 max-w-3xl mx-auto leading-relaxed font-medium">
-              A sanctuary where digital nomads discover balance between productivity and paradise, 
-              fostering meaningful connections in Lombok's pristine natural setting
+              Private oceanfront accommodations where digital nomads find the perfect balance between 
+              work and paradise in Lombok's pristine natural setting
             </p>
           </div>
 
@@ -137,173 +131,10 @@ function App() {
         </div>
       </section>
 
-      {/* What Makes It Special Section */}
-      <section className="py-24 bg-gradient-to-br from-white via-sand-25 to-ocean-25 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/60 to-transparent"></div>
-        <div className="relative z-10">
-        <div className="container mx-auto px-8 max-w-6xl">
-          <h2 className="text-3xl md:text-4xl font-light text-stone-900 mb-16 tracking-tight">
-            What makes it special
-          </h2>
-          
-          <div className="grid md:grid-cols-3 gap-12">
-            <div className="group">
-              <div className="overflow-hidden rounded-xl mb-6 shadow-lg">
-                <img 
-                  src="https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=600" 
-                  alt="Ocean ridge location with mountain views"
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-              <h3 className="text-lg font-semibold text-stone-900 mb-3 tracking-wide">Prime Ridge Location</h3>
-              <p className="text-stone-700 leading-relaxed font-medium text-sm">
-                Perched on an ocean-facing ridge between Tampah & Lancing beaches, with easy road access and natural cooling breezes from the sea.
-              </p>
-            </div>
-
-            <div className="group">
-              <div className="overflow-hidden rounded-xl mb-6 shadow-lg">
-                <img 
-                  src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600" 
-                  alt="Modern tropical architecture with natural materials"
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-              <h3 className="text-lg font-semibold text-stone-900 mb-3 tracking-wide">Tropical Modern Design</h3>
-              <p className="text-stone-700 leading-relaxed font-medium text-sm">
-                Thoughtfully crafted architecture blending white concrete with warm wood, bamboo accents, and traditional alang-alang roofing.
-              </p>
-            </div>
-
-            <div className="group">
-              <div className="overflow-hidden rounded-xl mb-6 shadow-lg">
-                <img 
-                  src="https://images.pexels.com/photos/2467558/pexels-photo-2467558.jpeg?auto=compress&cs=tinysrgb&w=600" 
-                  alt="Community cafe and coworking space with pool"
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-              <h3 className="text-lg font-semibold text-stone-900 mb-3 tracking-wide">Community Heart</h3>
-              <p className="text-stone-700 leading-relaxed font-medium text-sm">
-                A vibrant café and coworking space anchored by a stunning pool and lush green lounge, designed as the social center of our community.
-              </p>
-            </div>
-          </div>
-        </div>
-        </div>
-      </section>
-
-      {/* Values Section */}
-      <section className="py-32 bg-gradient-to-br from-white via-sand-50 to-ocean-50">
-        <div className="container mx-auto px-8 max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-20 items-center">
-            <div>
-              <h2 className="text-4xl md:text-5xl font-light text-stone-900 mb-12 tracking-tight leading-tight">
-                Where Simplicity
-                <span className="block">Meets Serenity</span>
-              </h2>
-              <div className="space-y-8">
-                <div className="flex items-start">
-                  <Sun className="w-5 h-5 text-coral-500 mr-6 mt-1 flex-shrink-0" />
-                  <div>
-                    <h3 className="text-lg font-semibold text-stone-900 mb-3 tracking-wide">Golden Hour Rituals</h3>
-                    <p className="text-stone-700 font-medium leading-relaxed text-sm">Embrace each day with sunrise meditation and sunset reflections</p>
-                  </div>
-                </div>
-                <div className="flex items-start">
-                  <Leaf className="w-5 h-5 text-ocean-500 mr-6 mt-1 flex-shrink-0" />
-                  <div>
-                    <h3 className="text-lg font-semibold text-stone-900 mb-3 tracking-wide">Natural Integration</h3>
-                    <p className="text-stone-700 font-medium leading-relaxed text-sm">Spaces designed to blur the boundaries between indoor comfort and tropical nature</p>
-                  </div>
-                </div>
-                <div className="flex items-start">
-                  <Heart className="w-5 h-5 text-coral-400 mr-6 mt-1 flex-shrink-0" />
-                  <div>
-                    <h3 className="text-lg font-semibold text-stone-900 mb-3 tracking-wide">Conscious Living</h3>
-                    <p className="text-stone-700 font-medium leading-relaxed text-sm">Sustainable practices and mindful consumption in harmony with local culture</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="relative">
-              <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl">
-                <img 
-                  src="https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=800" 
-                  alt="Tropical modern architecture with natural materials"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Lifestyle Gallery */}
-      <section className="py-32 bg-gradient-to-b from-white to-sand-50">
-        <div className="container mx-auto px-8 max-w-6xl">
-          <div className="text-center mb-20">
-            <h2 className="text-4xl md:text-5xl font-light text-stone-900 mb-8 tracking-tight">
-              Daily Rhythms
-            </h2>
-            <div className="w-16 h-px bg-ocean-400 mx-auto mb-8"></div>
-            <p className="text-lg text-stone-700 max-w-2xl mx-auto font-medium">
-              Every moment designed for balance and inspiration
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                image: "https://images.pexels.com/photos/390051/surfer-wave-sunset-the-indian-ocean-390051.jpeg?auto=compress&cs=tinysrgb&w=600",
-                title: "Dawn Surf",
-                description: "Greet the day with perfect waves"
-              },
-              {
-                image: "https://images.pexels.com/photos/1051838/pexels-photo-1051838.jpeg?auto=compress&cs=tinysrgb&w=600",
-                title: "Sunset Yoga",
-                description: "Find center as day transitions to night"
-              },
-              {
-                image: "https://images.pexels.com/photos/4050315/pexels-photo-4050315.jpeg?auto=compress&cs=tinysrgb&w=600",
-                title: "Focused Work",
-                description: "Productivity in inspiring spaces"
-              },
-              {
-                image: "https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=600",
-                title: "Island Exploration",
-                description: "Discover hidden gems and pristine nature"
-              },
-              {
-                image: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600",
-                title: "Shared Meals",
-                description: "Nourish body and community connections"
-              },
-              {
-                image: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600",
-                title: "Growth Sessions",
-                description: "Learn and evolve together"
-              }
-            ].map((activity, index) => (
-              <div key={index} className="group">
-                <div className="overflow-hidden rounded-xl mb-6">
-                  <img 
-                    src={activity.image}
-                    alt={activity.title}
-                    className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                  />
-                </div>
-                <h3 className="text-lg font-semibold text-stone-900 mb-2 tracking-wide">{activity.title}</h3>
-                <p className="text-stone-700 font-medium text-sm leading-relaxed">{activity.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Investment Section */}
-      <section id="investors" className="py-32 bg-gradient-to-br from-stone-800 via-stone-900 to-stone-800">
-        <div className="container mx-auto px-8 max-w-6xl">
+      <section id="investors" className="min-h-screen flex items-center bg-gradient-to-br from-stone-800 via-stone-900 to-stone-800 py-20">
+        <div className="w-full max-w-6xl mx-auto px-8">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div className="text-white">
               <h2 className="text-4xl md:text-5xl font-light mb-8 tracking-tight leading-tight">
@@ -312,8 +143,8 @@ function App() {
               </h2>
               <div className="w-16 h-px bg-ocean-400 mb-8"></div>
               <p className="text-lg mb-12 leading-relaxed font-medium text-stone-200">
-                Partner with us to create Indonesia's most thoughtful digital nomad destination. 
-                A sustainable investment in the future of remote work and conscious travel.
+                Partner with us to create Indonesia's most sought-after digital nomad retreat. 
+                A sustainable investment in the future of remote work and premium travel experiences.
               </p>
               
               <div className="space-y-6 mb-12">
@@ -464,22 +295,6 @@ function App() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gradient-to-t from-sand-100 to-sand-50 py-16">
-        <div className="container mx-auto px-8 text-center max-w-6xl">
-          <div className="flex items-center justify-center mb-8">
-            <Waves className="w-6 h-6 text-ocean-500 mr-3" />
-            <span className="text-xl font-semibold text-stone-900 tracking-wide">Lombok Ocean Coliving</span>
-          </div>
-          <p className="text-stone-700 mb-6 font-medium">
-            Creating mindful spaces for conscious nomads
-          </p>
-          <div className="w-16 h-px bg-stone-300 mx-auto mb-6"></div>
-          <p className="text-xs text-stone-600 font-medium tracking-wide">
-            © 2024 Lombok Ocean Coliving. Designed with intention.
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }
