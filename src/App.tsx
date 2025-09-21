@@ -1,13 +1,10 @@
 import React, { useState } from 'react';
 import { 
   MapPin, 
-  Wifi, 
+  Home, 
   Users, 
-  Waves, 
-  Mail, 
-  Phone,
-  Send,
-  CheckCircle
+  CheckCircle,
+  Palmtree
 } from 'lucide-react';
 
 function App() {
@@ -81,14 +78,14 @@ function App() {
       </section>
 
       {/* Vision Section */}
-      <section id="vision" className="min-h-screen flex items-center bg-gradient-to-br from-ocean-50 via-white to-sand-50 py-20">
+      <section id="vision" className="min-h-screen flex items-center py-20 bg-white">
         <div className="w-full max-w-6xl mx-auto px-8">
           <div className="text-center mb-20">
             <h2 className="text-4xl md:text-6xl font-light text-stone-900 mb-8 tracking-tight">
               Our Vision
             </h2>
             <div className="w-16 h-px bg-ocean-400 mx-auto mb-8"></div>
-            <p className="text-lg text-stone-700 max-w-3xl mx-auto leading-relaxed font-medium">
+            <p className="text-lg text-stone-700 max-w-3xl mx-auto leading-relaxed">
               Private oceanfront accommodations where digital nomads find the perfect balance between 
               work and paradise in Lombok's pristine natural setting
             </p>
@@ -97,7 +94,7 @@ function App() {
           <div className="grid md:grid-cols-3 gap-16">
             <div className="text-center group">
               <div className="w-16 h-16 bg-ocean-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-ocean-200 transition-colors duration-300">
-                <Wifi className="w-7 h-7 text-ocean-600" />
+                <Home className="w-7 h-7 text-ocean-600" />
               </div>
               <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Premium Spaces</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
@@ -108,7 +105,7 @@ function App() {
 
             <div className="text-center group">
               <div className="w-16 h-16 bg-sand-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-sand-200 transition-colors duration-300">
-                <Waves className="w-7 h-7 text-sand-600" />
+                <Palmtree className="w-7 h-7 text-sand-600" />
               </div>
               <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Ocean Lifestyle</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
@@ -133,55 +130,19 @@ function App() {
 
 
       {/* Investment Section */}
-      <section id="investors" className="min-h-screen flex items-center bg-gradient-to-br from-stone-800 via-stone-900 to-stone-800 py-20">
-        <div className="w-full max-w-6xl mx-auto px-8">
-          <div className="grid lg:grid-cols-2 gap-20 items-center">
-            <div className="text-white">
-              <h2 className="text-4xl md:text-5xl font-light mb-8 tracking-tight leading-tight">
-                Investment
-                <span className="block">Opportunity</span>
-              </h2>
-              <div className="w-16 h-px bg-ocean-400 mb-8"></div>
-              <p className="text-lg mb-12 leading-relaxed font-medium text-stone-200">
-                Partner with us to create Indonesia's most sought-after digital nomad retreat. 
-                A sustainable investment in the future of remote work and premium travel experiences.
-              </p>
-              
-              <div className="space-y-6 mb-12">
-                <div className="flex items-center">
-                  <div className="w-2 h-2 bg-ocean-400 rounded-full mr-4"></div>
-                  <span className="font-medium text-stone-200">Prime oceanfront location with secured permits</span>
-                </div>
-                <div className="flex items-center">
-                  <div className="w-2 h-2 bg-ocean-400 rounded-full mr-4"></div>
-                  <span className="font-medium text-stone-200">Sustainable design with local materials and practices</span>
-                </div>
-                <div className="flex items-center">
-                  <div className="w-2 h-2 bg-ocean-400 rounded-full mr-4"></div>
-                  <span className="font-medium text-stone-200">Experienced hospitality and development team</span>
-                </div>
-                <div className="flex items-center">
-                  <div className="w-2 h-2 bg-ocean-400 rounded-full mr-4"></div>
-                  <span className="font-medium text-stone-200">Growing market demand for premium coliving spaces</span>
-                </div>
-              </div>
+      <section id="investors" className="h-screen flex items-center justify-center bg-gradient-to-br from-stone-800 via-stone-900 to-stone-800">
+        <div className="w-full max-w-2xl mx-auto px-8 text-center">
+          <div className="text-white mb-10">
+            <h2 className="text-4xl md:text-5xl font-light mb-8 tracking-tight">
+              Join Our Vision
+            </h2>
+            <p className="text-base leading-relaxed text-stone-200">
+              Be part of building Indonesia's most sought-after retreat for conscious creators.
+            </p>
+          </div>
 
-              <div className="pt-8 border-t border-stone-700">
-                <div className="flex flex-col sm:flex-row sm:items-center space-y-4 sm:space-y-0 sm:space-x-8">
-                  <div className="flex items-center">
-                    <Mail className="w-4 h-4 text-ocean-400 mr-3" />
-                    <span className="text-stone-200 font-medium text-sm">hello@lombokcoliving.com</span>
-                  </div>
-                  <div className="flex items-center">
-                    <Phone className="w-4 h-4 text-ocean-400 mr-3" />
-                    <span className="text-stone-200 font-medium text-sm">+62 123 456 789</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl shadow-2xl p-10">
-              <h3 className="text-2xl font-semibold text-stone-900 mb-8 tracking-wide">
+          <div className="bg-white p-8">
+              <h3 className="text-xl font-light text-stone-900 mb-12">
                 Investment Inquiry
               </h3>
               
@@ -192,12 +153,9 @@ function App() {
                   <p className="text-stone-700 font-medium">We'll share detailed information within 24 hours.</p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-8">
-                  <div className="grid sm:grid-cols-2 gap-6">
+                <form onSubmit={handleSubmit} className="space-y-10">
+                  <div className="space-y-8">
                     <div>
-                      <label htmlFor="name" className="block text-xs font-semibold text-stone-700 mb-3 uppercase tracking-widest">
-                        Full Name
-                      </label>
                       <input
                         type="text"
                         id="name"
@@ -205,14 +163,11 @@ function App() {
                         required
                         value={formData.name}
                         onChange={handleInputChange}
-                        className="w-full px-0 py-3 border-0 border-b border-stone-300 focus:border-ocean-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-500 font-medium transition-colors duration-200"
-                        placeholder="John Smith"
+                        className="w-full px-0 py-4 border-0 border-b border-stone-200 focus:border-stone-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-400 transition-colors duration-300"
+                        placeholder="Full Name"
                       />
                     </div>
                     <div>
-                      <label htmlFor="email" className="block text-xs font-semibold text-stone-700 mb-3 uppercase tracking-widest">
-                        Email
-                      </label>
                       <input
                         type="email"
                         id="email"
@@ -220,78 +175,51 @@ function App() {
                         required
                         value={formData.email}
                         onChange={handleInputChange}
-                        className="w-full px-0 py-3 border-0 border-b border-stone-300 focus:border-ocean-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-500 font-medium transition-colors duration-200"
-                        placeholder="john@example.com"
+                        className="w-full px-0 py-4 border-0 border-b border-stone-200 focus:border-stone-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-400 transition-colors duration-300"
+                        placeholder="Email Address"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label htmlFor="company" className="block text-xs font-semibold text-stone-700 mb-3 uppercase tracking-widest">
-                      Company
-                    </label>
-                    <input
-                      type="text"
-                      id="company"
-                      name="company"
-                      value={formData.company}
-                      onChange={handleInputChange}
-                      className="w-full px-0 py-3 border-0 border-b border-stone-300 focus:border-ocean-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-500 font-medium transition-colors duration-200"
-                      placeholder="Investment Firm"
-                    />
-                  </div>
-
-                  <div>
-                    <label htmlFor="investmentRange" className="block text-xs font-semibold text-stone-700 mb-3 uppercase tracking-widest">
-                      Investment Range
-                    </label>
                     <select
                       id="investmentRange"
                       name="investmentRange"
                       required
                       value={formData.investmentRange}
                       onChange={handleInputChange}
-                      className="w-full px-0 py-3 border-0 border-b border-stone-300 focus:border-ocean-400 focus:ring-0 bg-transparent text-stone-900 font-medium transition-colors duration-200"
+                      className="w-full px-0 py-4 border-0 border-b border-stone-200 focus:border-stone-400 focus:ring-0 bg-transparent text-stone-900 transition-colors duration-300"
                     >
-                      <option value="">Select range</option>
+                      <option value="">Investment Range</option>
+                      <option value="10k-50k">$10,000 - $50,000</option>
                       <option value="50k-100k">$50,000 - $100,000</option>
                       <option value="100k-250k">$100,000 - $250,000</option>
                       <option value="250k-500k">$250,000 - $500,000</option>
-                      <option value="500k-1m">$500,000 - $1,000,000</option>
-                      <option value="1m+">$1,000,000+</option>
+                      <option value="500k+">$500,000+</option>
                     </select>
                   </div>
 
                   <div>
-                    <label htmlFor="message" className="block text-xs font-semibold text-stone-700 mb-3 uppercase tracking-widest">
-                      Message
-                    </label>
                     <textarea
                       id="message"
                       name="message"
-                      rows={4}
+                      rows={3}
                       value={formData.message}
                       onChange={handleInputChange}
-                      className="w-full px-0 py-3 border-0 border-b border-stone-300 focus:border-ocean-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-500 font-medium resize-none transition-colors duration-200"
-                      placeholder="Share your investment goals and questions..."
+                      className="w-full px-0 py-4 border-0 border-b border-stone-200 focus:border-stone-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-400 resize-none transition-colors duration-300"
+                      placeholder="Message (optional)"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full flex items-center justify-center px-8 py-4 bg-stone-800 hover:bg-stone-700 text-white font-semibold rounded-full transition-colors duration-200 mt-10"
+                    className="w-full px-8 py-4 bg-stone-900 hover:bg-stone-800 text-white transition-colors duration-300 mt-12"
                   >
-                    <Send className="w-4 h-4 mr-3" />
-                    Send Inquiry
+                    Submit
                   </button>
-
-                  <p className="text-xs text-stone-600 text-center font-medium mt-6">
-                    Your information is kept confidential and secure.
-                  </p>
                 </form>
               )}
             </div>
-          </div>
         </div>
       </section>
 
