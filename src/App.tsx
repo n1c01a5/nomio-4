@@ -43,7 +43,7 @@ function App() {
             className="w-full h-full object-cover"
           >
             <source 
-              src="https://f005.backblazeb2.com/file/lombok/202509191544+(1).mp4" 
+              src="/assets/lancing-beach.mp4" 
               type="video/mp4" 
             />
             <div className="w-full h-full bg-gradient-to-br from-ocean-200 via-ocean-300 to-sand-200"></div>
