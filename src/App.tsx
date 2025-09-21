@@ -93,8 +93,8 @@ function App() {
 
           <div className="grid md:grid-cols-3 gap-16">
             <div className="text-center group">
-              <div className="w-16 h-16 bg-ocean-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-ocean-200 transition-colors duration-300">
-                <Home className="w-7 h-7 text-ocean-600" />
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-green-200 transition-colors duration-300">
+                <Home className="w-7 h-7 text-green-600" />
               </div>
               <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Premium Spaces</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
@@ -104,8 +104,8 @@ function App() {
             </div>
 
             <div className="text-center group">
-              <div className="w-16 h-16 bg-sand-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-sand-200 transition-colors duration-300">
-                <Palmtree className="w-7 h-7 text-sand-600" />
+              <div className="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-yellow-200 transition-colors duration-300">
+                <Palmtree className="w-7 h-7 text-yellow-600" />
               </div>
               <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Ocean Lifestyle</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
