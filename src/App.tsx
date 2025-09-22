@@ -40,10 +40,12 @@ function App() {
             loop
             muted
             playsInline
+            preload="metadata"
+            poster="/assets/lancing-beach-poster.jpg"
             className="w-full h-full object-cover"
           >
             <source 
-              src="/assets/lancing-beach.mp4" 
+              src="/assets/lancing-beach-web.mp4" 
               type="video/mp4" 
             />
             <div className="w-full h-full bg-gradient-to-br from-ocean-200 via-ocean-300 to-sand-200"></div>
