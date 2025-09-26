@@ -4,8 +4,10 @@ import {
   Home, 
   Users, 
   CheckCircle,
-  Palmtree
+  Palmtree,
+  AlertCircle
 } from 'lucide-react';
+import { submitToAirtable } from './lib/airtable';
 
 function App() {
   const [formData, setFormData] = useState({
@@ -16,6 +18,8 @@ function App() {
     message: ''
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({
@@ -24,10 +28,37 @@ function App() {
     });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitted(true);
-    setTimeout(() => setIsSubmitted(false), 3000);
+    setIsSubmitting(true);
+    setError(null);
+    
+    try {
+      // Submit to Airtable
+      await submitToAirtable(formData);
+      
+      // Show success message
+      setIsSubmitted(true);
+      
+      // Reset form
+      setFormData({
+        name: '',
+        email: '',
+        company: '',
+        investmentRange: '',
+        message: ''
+      });
+      
+      // Hide success message after 5 seconds
+      setTimeout(() => {
+        setIsSubmitted(false);
+      }, 5000);
+    } catch (err) {
+      console.error('Error submitting form:', err);
+      setError('Something went wrong. Please try again or contact us directly.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -45,7 +76,7 @@ function App() {
             className="w-full h-full object-cover"
           >
             <source 
-              src="/assets/lancing-beach-web.mp4" 
+              src="/assets/lancing-beach-webs.mp4" 
               type="video/mp4" 
             />
             <div className="w-full h-full bg-gradient-to-br from-ocean-200 via-ocean-300 to-sand-200"></div>
@@ -148,6 +179,15 @@ function App() {
                 Investment Inquiry
               </h3>
               
+              {error && (
+                <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded">
+                  <div className="flex items-center">
+                    <AlertCircle className="w-5 h-5 text-red-600 mr-2" />
+                    <p className="text-sm text-red-700">{error}</p>
+                  </div>
+                </div>
+              )}
+              
               {isSubmitted ? (
                 <div className="text-center py-12">
                   <CheckCircle className="w-12 h-12 text-ocean-500 mx-auto mb-6" />
@@ -192,12 +232,12 @@ function App() {
                       onChange={handleInputChange}
                       className="w-full px-0 py-4 border-0 border-b border-stone-200 focus:border-stone-400 focus:ring-0 bg-transparent text-stone-900 transition-colors duration-300"
                     >
-                      <option value="">Investment Range</option>
-                      <option value="10k-50k">$10,000 - $50,000</option>
+                      <option value="">Investment Range *</option>
+                      <option value="10k-25k">$10,000 - $25,000</option>
+                      <option value="25k-50k">$25,000 - $50,000</option>
                       <option value="50k-100k">$50,000 - $100,000</option>
                       <option value="100k-250k">$100,000 - $250,000</option>
-                      <option value="250k-500k">$250,000 - $500,000</option>
-                      <option value="500k+">$500,000+</option>
+                      <option value="250k+">$250,000+</option>
                     </select>
                   </div>
 
@@ -215,9 +255,10 @@ function App() {
 
                   <button
                     type="submit"
-                    className="w-full px-8 py-4 bg-stone-900 hover:bg-stone-800 text-white transition-colors duration-300 mt-12"
+                    disabled={isSubmitting}
+                    className="w-full px-8 py-4 bg-stone-900 hover:bg-stone-800 text-white transition-colors duration-300 mt-12 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
-                    Submit
+                    {isSubmitting ? 'Submitting...' : 'Submit'}
                   </button>
                 </form>
               )}
