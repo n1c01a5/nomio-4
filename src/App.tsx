@@ -101,7 +101,7 @@ function App() {
               Join the early circle
             </button>
             <button 
-              onClick={() => window.open('#', '_blank')}
+              onClick={() => window.open('/assets/one-pager-nomio.pdf', '_blank')}
               className="text-white font-medium hover:text-opacity-80 transition-all duration-300 underline underline-offset-4"
             >
               Get the 1-pager
