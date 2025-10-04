@@ -8,6 +8,7 @@ interface InvestmentSubmission {
   email: string;
   investmentRange: string;
   message?: string;
+  onePager?: boolean;
 }
 
 // Map frontend values to Airtable select options
@@ -33,9 +34,10 @@ export const submitToAirtable = async (formData: InvestmentSubmission): Promise<
       'Email': formData.email,
       'Investment Range': mapInvestmentRange(formData.investmentRange),
       'Message': formData.message || '',
-      'Submission Source': 'Website Nomio.io',
+      'Submission Source': 'Website Nomio.cc',
       'Submission Received Date': currentDate,
-      'Follow Up Status': 'Pending'
+      'Follow Up Status': 'Pending',
+      'One Pager': Boolean(formData.onePager),
     }
   };
 

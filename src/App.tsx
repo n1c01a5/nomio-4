@@ -15,16 +15,19 @@ function App() {
     email: '',
     company: '',
     investmentRange: '',
-    message: ''
+    message: '',
+    onePager: false,
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    const target = e.target as HTMLInputElement;
+    const value = target.type === 'checkbox' ? target.checked : target.value;
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value
+      [target.name]: value as any,
     });
   };
 
@@ -46,7 +49,8 @@ function App() {
         email: '',
         company: '',
         investmentRange: '',
-        message: ''
+        message: '',
+        onePager: false,
       });
       
       // Hide success message after 5 seconds
@@ -101,7 +105,7 @@ function App() {
               Join the early circle
             </button>
             <button 
-              onClick={() => window.open('/assets/one-pager-nomio.pdf', '_blank')}
+              onClick={() => document.getElementById('investors')?.scrollIntoView({ behavior: 'smooth' })}
               className="text-white font-medium hover:text-opacity-80 transition-all duration-300 underline underline-offset-4"
             >
               Get the 1-pager
@@ -251,6 +255,20 @@ function App() {
                       className="w-full px-0 py-4 border-0 border-b border-stone-200 focus:border-stone-400 focus:ring-0 bg-transparent text-stone-900 placeholder-stone-400 resize-none transition-colors duration-300"
                       placeholder="Message (optional)"
                     />
+                  </div>
+
+                  <div className="flex items-center gap-3 pt-2">
+                    <input
+                      id="onePager"
+                      name="onePager"
+                      type="checkbox"
+                      checked={formData.onePager}
+                      onChange={handleInputChange}
+                      className="h-4 w-4 rounded border-stone-300 text-stone-900 focus:ring-stone-600"
+                    />
+                    <label htmlFor="onePager" className="text-sm text-stone-700 select-none">
+                      I want to receive the One-Pager
+                    </label>
                   </div>
 
                   <button
