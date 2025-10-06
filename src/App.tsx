@@ -104,12 +104,15 @@ function App() {
             >
               Join the early circle
             </button>
+            {/* feature flipping: "Get the 1-pager" button temporarily disabled (asset not ready). Keeping original button commented for easy restore. */}
+            {/*
             <button 
               onClick={() => document.getElementById('investors')?.scrollIntoView({ behavior: 'smooth' })}
               className="text-white font-medium hover:text-opacity-80 transition-all duration-300 underline underline-offset-4"
             >
               Get the 1-pager
             </button>
+            */}
           </div>
         </div>
       </section>
@@ -257,6 +260,8 @@ function App() {
                     />
                   </div>
 
+                  {/* feature flipping: One-Pager checkbox temporarily disabled (asset not ready). Keeping original block commented for easy restore. */}
+                  {/**
                   <div className="flex items-center gap-3 pt-2">
                     <input
                       id="onePager"
@@ -270,6 +275,7 @@ function App() {
                       I want to receive the One-Pager
                     </label>
                   </div>
+                  */}
 
                   <button
                     type="submit"
