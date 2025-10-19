@@ -93,16 +93,19 @@ function App() {
             <MapPin className="w-5 h-5 mr-2 text-white opacity-80" />
             <span className="text-sm font-medium tracking-widest uppercase">Nomio — South Lombok</span>
           </div>
-          <h1 className="text-6xl md:text-8xl font-light mb-8 leading-none tracking-tight">
-            Ocean Stays
-            <span className="block font-medium">for builders</span>
+          <h1 className="text-5xl md:text-7xl mb-4 leading-tight tracking-tight">
+            <span className="font-bold">Luxury Living</span><br />
+            <span className="font-medium">That Actually Deliver Returns</span>
           </h1>
+          <div className="text-xl md:text-2xl text-white/90 mb-8 font-semibold">
+            <div className="mb-2">18%-25% IRR • From $20k Entry • Full Capital Return in 38 Months</div>
+          </div>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <button 
+            <button
               onClick={() => document.getElementById('investors')?.scrollIntoView({ behavior: 'smooth' })}
               className="px-8 py-3 bg-white bg-opacity-20 backdrop-blur-sm border border-white border-opacity-30 hover:bg-opacity-30 text-white font-light rounded-full transition-all duration-300"
             >
-              Join the early circle
+              Reserve Your Allocation
             </button>
             {/* feature flipping: "Get the 1-pager" button temporarily disabled (asset not ready). Keeping original button commented for easy restore. */}
             {/*
@@ -117,51 +120,44 @@ function App() {
         </div>
       </section>
 
-      {/* Vision Section */}
-      <section id="vision" className="min-h-screen flex items-center py-20 bg-white">
+      {/* Investment Opportunity Section */}
+      <section id="opportunity" className="min-h-screen flex items-center py-20 bg-white">
         <div className="w-full max-w-6xl mx-auto px-8">
           <div className="text-center mb-20">
             <h2 className="text-4xl md:text-6xl font-light text-stone-900 mb-8 tracking-tight">
-              Our Vision
+              The Investment Opportunity
             </h2>
             <div className="w-16 h-px bg-ocean-400 mx-auto mb-8"></div>
-            <p className="text-lg text-stone-700 max-w-3xl mx-auto leading-relaxed">
-              Private oceanfront accommodations where digital nomads find the perfect balance between 
-              work and paradise in Lombok's pristine natural setting
-            </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-16">
             <div className="text-center group">
               <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-green-200 transition-colors duration-300">
-                <Home className="w-7 h-7 text-green-600" />
+                <span className="text-2xl">💰</span>
               </div>
-              <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Premium Spaces</h3>
+              <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Your Returns</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
-                Thoughtfully designed accommodations with ocean views, 
-                high-speed connectivity, and spaces that inspire both rest and creativity
+                20% annual returns projected on your investment. Put in $50k, get around $2,500 every quarter in your pocket. Break even in 24-38 months.
               </p>
             </div>
 
             <div className="text-center group">
               <div className="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-yellow-200 transition-colors duration-300">
-                <Palmtree className="w-7 h-7 text-yellow-600" />
+                <span className="text-2xl">🚀</span>
               </div>
-              <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Ocean Lifestyle</h3>
+              <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Why Lombok Now</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
-                Surf at dawn, work with ocean views, practice yoga at sunset. 
-                A lifestyle that harmonizes productivity with natural rhythms
+                Land values have been growing 15% per year for the past 3 years. Exactly like Bali was in 2015 — before it exploded. You're getting in before the market gets crowded and prices go up.
               </p>
             </div>
 
             <div className="text-center group">
-              <div className="w-16 h-16 bg-coral-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-coral-200 transition-colors duration-300">
-                <Users className="w-7 h-7 text-coral-600" />
+              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-blue-200 transition-colors duration-300">
+                <span className="text-2xl">🛡️</span>
               </div>
-              <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Mindful Community</h3>
+              <h3 className="text-xl font-semibold text-stone-900 mb-6 tracking-wide">Security & Alignment</h3>
               <p className="text-stone-700 leading-relaxed font-medium text-sm">
-                Connect with conscious creators and entrepreneurs who value 
-                authentic relationships and shared growth experiences
+                We put $150k of our own money into this project. That's 33% of the total. If you lose, we lose even more. All operating costs are already included in the model.
               </p>
             </div>
           </div>
@@ -174,10 +170,10 @@ function App() {
         <div className="w-full max-w-2xl mx-auto px-8 text-center">
           <div className="text-white mb-10">
             <h2 className="text-4xl md:text-5xl font-light mb-8 tracking-tight">
-              Join Our Vision
+              Join the Early Circle
             </h2>
             <p className="text-base leading-relaxed text-stone-200">
-              Be part of building Indonesia's most sought-after retreat for conscious creators.
+              We're opening the first investor round for the Nomio flagship site. Be part of the project defining how premium remote living looks and performs in Indonesia's next growth destination.
             </p>
           </div>
 
